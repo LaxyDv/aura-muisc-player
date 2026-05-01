@@ -1,0 +1,5 @@
+{
+  "name": "Aura Music Player",
+  "description": "Premium streaming music player with atmospheric UI. Includes features like playlists, recent plays, explore tab, shuffle, sleep timer, and liked/downloaded mock functionality.",
+  "requestFramePermissions": []
+}
